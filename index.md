@@ -1,8 +1,5 @@
 ---
 layout: default
-title: "Happy Jekylling!"
+title: "axel henriksson"
 ---
-
-## You're ready to go!
-
-Start developing your Jekyll website.
+Hello and welcome to my site!

@@ -1,0 +1,47 @@
+---
+layout: default
+title: isoflute
+---
+<h1>isoflute</h1>
+<h3>A MIDI controller EWI with an isomorphic keyboard based on ESP32-S3</h3>
+<h4><a href="https://github.com/axelh2006/isoflute">github</a></h4>
+<h2>features</h2>
+<ul>
+  <li>28 keys arranged in 4 rows using the Wicki-Hayden layout</li>
+  <li>Sends MIDI pressure CC and aftertouch based on air pressure readings</li>
+  <li>Pressure sensor pad for MIDI modulation</li>
+  <li>Sends pitch bend based on tilt</li>
+  <li>Both USB MIDI and TRS MIDI (type A)</li>
+  <li>UI for changing settings such as pressure range, treshold and curve</li>
+  <li>3D printed enclosure and keycaps</li>
+</ul>
+<h2>parts used</h2>
+<ul>
+  <li>WaveShare ESP32-S3-PICO development board</li>
+  <li>Adafruit LPS28 air pressure sensor module</li>
+  <li>ADXL345 accelerometer module</li>
+  <li>SSD1306 OLED module</li>
+  <li>28x Kailh black mechanical keyboard switches</li>
+  <li>4x 74HC4051 8ch analog multiplexers</li>
+  <li>3.5mm stereo audio jack</li>
+  <li>0 - 2kg FSR pressure sensor (too small, a FSR with higher pressure range should be used)</li>
+  <li>Some resistors for MIDI out and I2C pullup</li>
+</ul>
+<h2>future plans</h2>
+<ul>
+  <li>New version with PCB instead of protoboard</li>
+  <li>Different pressure sensor and accelerometer for reduced cost</li>
+  <li>A battery</li>
+  <li>Wireless MIDI</li>
+  <li>Smaller footprint</li>
+</ul>
+<h2>the code</h2>
+<p>I used VS Code with PlatformIO and arduinoesp32 framework for writing and uploading code. I decided on using the
+  Arduino framework instead of ESP-IDF because of previous experience.</p>
+<h3>libraries used</h3>
+<ul>
+  <li>Adafruit LPS28</li>
+  <li>Adafruit ADXL345 Unified</li>
+  <li>U8g2 by olikraus</li>
+  <li>Button2 by Lennart Hennings</li>
+</ul>
